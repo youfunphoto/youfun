@@ -1,0 +1,1271 @@
+{
+ "version": "0.4",
+ "title": "Homepage",
+ "type": "page",
+ "metadata": {
+  "template_type": "single-home",
+  "include_in_zip": "1",
+  "elementor_pro_required": null,
+  "wp_page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "5a3cd889",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "90",
+     "right": "20",
+     "bottom": "90",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Hero",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a3c7bbc",
+     "elType": "column",
+     "settings": {
+      "_column_size": 55,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3c1eef",
+       "elType": "widget",
+       "settings": {
+        "title": "Capture the moment, keep the strip",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a3c3dde",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Turn a few poses into a photo strip that feels like you, free, private, and right in your browser</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a3c5ccd",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/#booth",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "left",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "fadeInLeft",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a3cb99a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 45,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3c9aab",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.sv{display:flex;gap:18px;justify-content:center;align-items:flex-start;padding:10px}.sv .s{background:#fff;padding:12px 12px 36px;border-radius:6px;box-shadow:0 18px 40px rgba(27,22,48,.18);width:150px;display:grid;gap:8px}.sv .s i{display:block;aspect-ratio:4/3;border-radius:3px}.sv .s b{font:700 12px Sora,sans-serif;color:#1B1630;text-align:center;margin-top:6px}.sv .a{transform:rotate(-6deg) translateY(20px)}.sv .b{transform:rotate(3deg);background:#FF5FA2}.sv .b b{color:#fff}.sv .c{transform:rotate(8deg) translateY(36px);background:#FFE680}@media(max-width:600px){.sv .s{width:96px}}.sv{position:relative}@keyframes dr{from{opacity:0;transform:translateY(-90px) rotate(calc(var(--r)*3))}to{opacity:1;transform:translateY(var(--y)) rotate(var(--r))}}@keyframes fl{0%,100%{transform:translateY(var(--y)) rotate(var(--r))}50%{transform:translateY(calc(var(--y) - 14px)) rotate(calc(var(--r) + 2deg))}}.sv .s{transition:box-shadow .3s}.sv .a{--r:-6deg;--y:20px;animation:dr .9s cubic-bezier(.2,.9,.3,1.2) .1s both,fl 5s ease-in-out 1.1s infinite}.sv .b{--r:3deg;--y:0px;animation:dr .9s cubic-bezier(.2,.9,.3,1.2) .35s both,fl 6s ease-in-out 1.35s infinite}.sv .c{--r:8deg;--y:36px;animation:dr .9s cubic-bezier(.2,.9,.3,1.2) .6s both,fl 5.5s ease-in-out 1.6s infinite}.sv .s:hover{box-shadow:0 26px 54px rgba(255,95,162,.35)}.sp{position:absolute;color:#FFB703;font-size:22px;animation:tw 2.4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(30deg)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style>\n<div class=\"sv\"><span class=\"sp\" style=\"left:2%;top:6%\">&#10022;</span><span class=\"sp\" style=\"right:4%;top:2%;animation-delay:.8s;color:#FF5FA2\">&#10022;</span><span class=\"sp\" style=\"left:48%;bottom:0;animation-delay:1.4s;color:#8E7CFF\">&#10022;</span><div class=\"s a\"><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><b>photobooth</b></div><div class=\"s b\"><i style=\"background:#fff\"></i><i style=\"background:#FFE0EF\"></i><i style=\"background:#fff\"></i><i style=\"background:#FFE0EF\"></i><b>with love</b></div><div class=\"s c\"><i style=\"background:#fff7c7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#fff7c7\"></i><i style=\"background:#CFE8FF\"></i><b>vintage</b></div></div><script>(function(){var l=document.querySelector('link[rel=\"https://api.w.org/\"]');if(!l)return;var p;try{p=new URL(l.href).pathname.replace(/wp-json\\/?$/,\"\").replace(/\\/$/,\"\")}catch(e){return}if(!p)return;function fx(){document.querySelectorAll('a[href^=\"/\"]').forEach(function(a){var h=a.getAttribute(\"href\");if(h.indexOf(\"//\")===0||h===p||h.indexOf(p+\"/\")===0||a.getAttribute(\"data-fx\"))return;a.setAttribute(\"data-fx\",\"1\");a.setAttribute(\"href\",p+h)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",fx);else fx()})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a3d3556",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "48",
+     "right": "20",
+     "bottom": "48",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Stats",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a3d1667",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3cf778",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.sts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center;font-family:Sora,sans-serif}.sts b{display:block;font-size:40px;color:#FF5FA2}.sts span{font:500 15px \"DM Sans\";color:#5B5670}@media(max-width:700px){.sts{grid-template-columns:repeat(2,1fr)}}.rv>div,.rv .cd{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.2)}.rv.in>div,.rv.in .cd{opacity:1;transform:none}.rv.in>:nth-child(2){transition-delay:.12s}.rv.in>:nth-child(3){transition-delay:.24s}.rv.in>:nth-child(4){transition-delay:.36s}.rv.in>:nth-child(n+5){transition-delay:.48s}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div class=\"sts rv\"><div><b data-n=\"100\" data-s=\"+\">100+</b><span>Frame colors</span></div><div><b data-n=\"10\" data-s=\"+\">10+</b><span>Layouts</span></div><div><b data-n=\"3\" data-s=\"s\">3s</b><span>Countdown per shot</span></div><div><b data-n=\"0\" data-s=\"\">0</b><span>Photos stored</span></div></div><script>(function(){var q=document.querySelectorAll(\".rv:not(.ob)\");function cnt(e){e.querySelectorAll(\"[data-n]\").forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||\"\",t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1200);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}function go(e){e.classList.add(\"in\",\"ob\");cnt(e)}if(!(\"IntersectionObserver\"in window)){q.forEach(go);return}var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{threshold:.15});q.forEach(function(e){io.observe(e)})})();</script><script>(function(){var l=document.querySelector('link[rel=\"https://api.w.org/\"]');if(!l)return;var p;try{p=new URL(l.href).pathname.replace(/wp-json\\/?$/,\"\").replace(/\\/$/,\"\")}catch(e){return}if(!p)return;function fx(){document.querySelectorAll('a[href^=\"/\"]').forEach(function(a){var h=a.getAttribute(\"href\");if(h.indexOf(\"//\")===0||h===p||h.indexOf(p+\"/\")===0||a.getAttribute(\"data-fx\"))return;a.setAttribute(\"data-fx\",\"1\");a.setAttribute(\"href\",p+h)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",fx);else fx()})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a586565",
+   "elType": "section",
+   "settings": {
+    "layout": "full_width",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Marquee",
+    "background_background": "classic",
+    "background_color": "#1B1630"
+   },
+   "elements": [
+    {
+     "id": "5a584676",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a582787",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.mq{overflow:hidden;padding:18px 0}.mq .tk{display:flex;gap:20px;width:max-content;animation:mq 30s linear infinite}.mq:hover .tk{animation-play-state:paused}.mq .h{display:grid;grid-template-columns:repeat(4,38px);gap:4px;background:#fff;padding:6px;border-radius:4px;flex:none}.mq .h i{display:block;aspect-ratio:4/3;border-radius:2px}.mq .w{flex:none;align-self:center;font:700 18px Sora,sans-serif;color:#FFE680;white-space:nowrap}@keyframes mq{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div class=\"mq\"><div class=\"tk\"><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i></div><span class=\"w\">say cheese &#10022;</span><div class=\"h\" style=\"background:#FFD1E6\"><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i></div><span class=\"w\">strike a pose &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i></div><span class=\"w\">3 - 2 - 1 &#10022;</span><div class=\"h\" style=\"background:#FFF0A6\"><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i></div><span class=\"w\">snap! &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i></div><span class=\"w\">best friends &#10022;</span><div class=\"h\" style=\"background:#FFE0C7\"><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i></div><span class=\"w\">say cheese &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i></div><span class=\"w\">strike a pose &#10022;</span><div class=\"h\" style=\"background:#FFD1E6\"><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i></div><span class=\"w\">3 - 2 - 1 &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i></div><span class=\"w\">snap! &#10022;</span><div class=\"h\" style=\"background:#FFF0A6\"><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i></div><span class=\"w\">best friends &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i></div><span class=\"w\">say cheese &#10022;</span><div class=\"h\" style=\"background:#FFD1E6\"><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i></div><span class=\"w\">strike a pose &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i></div><span class=\"w\">3 - 2 - 1 &#10022;</span><div class=\"h\" style=\"background:#FFF0A6\"><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i></div><span class=\"w\">snap! &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i></div><span class=\"w\">best friends &#10022;</span><div class=\"h\" style=\"background:#FFE0C7\"><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i></div><span class=\"w\">say cheese &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFD1E6\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i></div><span class=\"w\">strike a pose &#10022;</span><div class=\"h\" style=\"background:#FFD1E6\"><i style=\"background:#E9DDFF\"></i><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i></div><span class=\"w\">3 - 2 - 1 &#10022;</span><div class=\"h\" style=\"background:#fff\"><i style=\"background:#FFF0A6\"></i><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i></div><span class=\"w\">snap! &#10022;</span><div class=\"h\" style=\"background:#FFF0A6\"><i style=\"background:#C9F2DC\"></i><i style=\"background:#FFE0C7\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#FFD1E6\"></i></div><span class=\"w\">best friends &#10022;</span></div></div><script>(function(){var l=document.querySelector('link[rel=\"https://api.w.org/\"]');if(!l)return;var p;try{p=new URL(l.href).pathname.replace(/wp-json\\/?$/,\"\").replace(/\\/$/,\"\")}catch(e){return}if(!p)return;function fx(){document.querySelectorAll('a[href^=\"/\"]').forEach(function(a){var h=a.getAttribute(\"href\");if(h.indexOf(\"//\")===0||h===p||h.indexOf(p+\"/\")===0||a.getAttribute(\"data-fx\"))return;a.setAttribute(\"data-fx\",\"1\");a.setAttribute(\"href\",p+h)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",fx);else fx()})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a3db112",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "How it works",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a3d9223",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3d5445",
+       "elType": "widget",
+       "settings": {
+        "title": "How it works",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 42,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a3d7334",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Four quick steps between you and your photo strip</p>",
+        "text_color": "#5B5670",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a3ec779",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "20",
+     "bottom": "0",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Steps",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a3deef0",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3dd001",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-th-large",
+         "library": "fa-solid"
+        },
+        "title_text": "1. Choose a layout",
+        "description_text": "Pick strips, filters, or a grid",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a3e2cce",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3e0ddf",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-camera",
+         "library": "fa-solid"
+        },
+        "title_text": "2. Strike a pose",
+        "description_text": "Allow the camera and pose after a 3-second countdown",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a3e6aac",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3e4bbd",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-palette",
+         "library": "fa-solid"
+        },
+        "title_text": "3. Customize",
+        "description_text": "Change frame colors and make it yours",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 320,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a3ea88a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3e899b",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-download",
+         "library": "fa-solid"
+        },
+        "title_text": "4. Download",
+        "description_text": "Save a high-resolution strip instantly",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 480,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a3f8113",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Layouts",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a3f6224",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3ee668",
+       "elType": "widget",
+       "settings": {
+        "title": "Pick your vibe",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 42,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a3f0557",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>From classic strips to seasonal layouts</p>",
+        "text_color": "#5B5670",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a3f2446",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;font-family:\"DM Sans\",sans-serif}.cg .cd{text-align:center}.cg .s{display:grid;gap:6px;padding:10px 10px 28px;border-radius:6px;box-shadow:0 10px 28px rgba(27,22,48,.14);max-width:150px;margin:0 auto 14px}.cg .s i{display:block;aspect-ratio:4/3;border-radius:3px}.cg h4{font:700 18px Sora,sans-serif;color:#1B1630;margin:0 0 4px}.cg p{font-size:14px;color:#5B5670;margin:0}@media(max-width:900px){.cg{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.cg{grid-template-columns:1fr}}.rv>div,.rv .cd{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.2)}.rv.in>div,.rv.in .cd{opacity:1;transform:none}.rv.in>:nth-child(2){transition-delay:.12s}.rv.in>:nth-child(3){transition-delay:.24s}.rv.in>:nth-child(4){transition-delay:.36s}.rv.in>:nth-child(n+5){transition-delay:.48s}.cg .cd .s{transition:transform .35s cubic-bezier(.2,.9,.3,1.4),box-shadow .35s}.cg .cd:hover .s{transform:translateY(-10px) rotate(-3deg);box-shadow:0 22px 44px rgba(255,95,162,.3)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}.cg a.cd{text-decoration:none;color:inherit;display:block;cursor:pointer}</style><div class=\"cg rv\"><a class=\"cd\" href=\"/photobooth/?layout=s4#booth\"><div class=\"s\" style=\"background:#fff;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i></div><h4>Original Strip</h4><p>The classic 4-shot booth strip</p></a><a class=\"cd\" href=\"/photobooth/?layout=s3#booth\"><div class=\"s\" style=\"background:#FFD1E6;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Short Strip</h4><p>Three poses, quick and cute</p></a><a class=\"cd\" href=\"/photobooth/?layout=g4#booth\"><div class=\"s\" style=\"background:#CFE8FF;grid-template-columns:repeat(2,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Grid of 4</h4><p>A 2 x 2 square for feeds</p></a><a class=\"cd\" href=\"/photobooth/?layout=s4&color=FFE0EF#booth\"><div class=\"s\" style=\"background:#FFE0EF;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Hearts Filter</h4><p>Pink frame with a heart vibe</p></a></div><script>(function(){var q=document.querySelectorAll(\".rv:not(.ob)\");function cnt(e){e.querySelectorAll(\"[data-n]\").forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||\"\",t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1200);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}function go(e){e.classList.add(\"in\",\"ob\");cnt(e)}if(!(\"IntersectionObserver\"in window)){q.forEach(go);return}var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{threshold:.15});q.forEach(function(e){io.observe(e)})})();</script><script>(function(){var l=document.querySelector('link[rel=\"https://api.w.org/\"]');if(!l)return;var p;try{p=new URL(l.href).pathname.replace(/wp-json\\/?$/,\"\").replace(/\\/$/,\"\")}catch(e){return}if(!p)return;function fx(){document.querySelectorAll('a[href^=\"/\"]').forEach(function(a){var h=a.getAttribute(\"href\");if(h.indexOf(\"//\")===0||h===p||h.indexOf(p+\"/\")===0||a.getAttribute(\"data-fx\"))return;a.setAttribute(\"data-fx\",\"1\");a.setAttribute(\"href\",p+h)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",fx);else fx()})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      },
+      {
+       "id": "5a3f4335",
+       "elType": "widget",
+       "settings": {
+        "text": "See all layouts",
+        "link": {
+         "url": "/choose-layout/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "center",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "zoomIn",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a40b669",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Features",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a3fdde0",
+     "elType": "column",
+     "settings": {
+      "_column_size": 40,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3fa002",
+       "elType": "widget",
+       "settings": {
+        "title": "Built for fun, built for privacy",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a3fbef1",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Everything runs in your browser, so your photos never leave your device</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a401bbe",
+     "elType": "column",
+     "settings": {
+      "_column_size": 20,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a3ffccf",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-lock",
+         "library": "fa-solid"
+        },
+        "title_text": "Private by design",
+        "description_text": "No uploads, no accounts, no storage",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a40599c",
+     "elType": "column",
+     "settings": {
+      "_column_size": 20,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a403aad",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-mobile-alt",
+         "library": "fa-solid"
+        },
+        "title_text": "Mobile ready",
+        "description_text": "Works in portrait and landscape",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 320,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a40977a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 20,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a40788b",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-bolt",
+         "library": "fa-solid"
+        },
+        "title_text": "Instant",
+        "description_text": "Download your strip in seconds",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 480,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a413225",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Testimonials",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a411336",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a40d558",
+       "elType": "widget",
+       "settings": {
+        "title": "Loved by photo-strip fans",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 42,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a40f447",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.qq{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-family:\"DM Sans\"}.qq div{background:#fff;border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(27,22,48,.08)}.qq p{margin:0 0 14px;color:#1B1630;font-size:17px}.qq span{font:700 14px Sora;color:#FF5FA2}@media(max-width:800px){.qq{grid-template-columns:1fr}}.rv>div,.rv .cd{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.2)}.rv.in>div,.rv.in .cd{opacity:1;transform:none}.rv.in>:nth-child(2){transition-delay:.12s}.rv.in>:nth-child(3){transition-delay:.24s}.rv.in>:nth-child(4){transition-delay:.36s}.rv.in>:nth-child(n+5){transition-delay:.48s}.rv.in.qq>div:hover,.rv.in.pr>div:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(27,22,48,.16)}.pr .hl{animation:gl 3s ease-in-out infinite}@keyframes gl{0%,100%{box-shadow:0 0 0 0 rgba(255,95,162,.45)}50%{box-shadow:0 0 0 14px rgba(255,95,162,0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div class=\"qq rv\"><div><p>Took 4 poses with my besties in under a minute, the strip looks so real!</p><span>@vibeswithbella</span></div><div><p>No sign-up, no app, opened it on my phone at a party and everyone queued up</p><span>@mika.snaps</span></div><div><p>Love that nothing gets uploaded, great for our school event</p><span>@teacher.rae</span></div></div><script>(function(){var q=document.querySelectorAll(\".rv:not(.ob)\");function cnt(e){e.querySelectorAll(\"[data-n]\").forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||\"\",t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1200);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}function go(e){e.classList.add(\"in\",\"ob\");cnt(e)}if(!(\"IntersectionObserver\"in window)){q.forEach(go);return}var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{threshold:.15});q.forEach(function(e){io.observe(e)})})();</script><script>(function(){var l=document.querySelector('link[rel=\"https://api.w.org/\"]');if(!l)return;var p;try{p=new URL(l.href).pathname.replace(/wp-json\\/?$/,\"\").replace(/\\/$/,\"\")}catch(e){return}if(!p)return;function fx(){document.querySelectorAll('a[href^=\"/\"]').forEach(function(a){var h=a.getAttribute(\"href\");if(h.indexOf(\"//\")===0||h===p||h.indexOf(p+\"/\")===0||a.getAttribute(\"data-fx\"))return;a.setAttribute(\"data-fx\",\"1\");a.setAttribute(\"href\",p+h)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",fx);else fx()})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a42677b",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "FAQ",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a418ef2",
+     "elType": "column",
+     "settings": {
+      "_column_size": 40,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a415114",
+       "elType": "widget",
+       "settings": {
+        "title": "Got questions?",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 42,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a417003",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Everything you need to know before you pose</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a42488c",
+     "elType": "column",
+     "settings": {
+      "_column_size": 60,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a42299d",
+       "elType": "widget",
+       "settings": {
+        "tabs": [
+         {
+          "tab_title": "How do I use this site?",
+          "tab_content": "<p>Choose a layout, allow camera access, then pose for each shot after a 3-second countdown, then pick a template or frame color, or upload your own Canva design, and press Download</p>",
+          "_id": "5a41ade1"
+         },
+         {
+          "tab_title": "Can I use it on my phone?",
+          "tab_content": "<p>Yes, the booth works on phones and tablets in portrait or landscape</p>",
+          "_id": "5a41ccd0"
+         },
+         {
+          "tab_title": "Do you store my photos?",
+          "tab_content": "<p>No, everything runs locally in your browser and your photos are never uploaded</p>",
+          "_id": "5a41ebbf"
+         },
+         {
+          "tab_title": "Can I customize my strip?",
+          "tab_content": "<p>You can switch layouts, pick one of 9 templates or a frame color, edit with filters, stickers and a caption, or use your own frame designed in Canva</p>",
+          "_id": "5a420aae"
+         }
+        ],
+        "title_color": "#1B1630",
+        "tab_active_color": "#FF5FA2",
+        "content_color": "#5B5670",
+        "_animation": "fadeInRight",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "accordion"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a430226",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "CTA",
+    "background_background": "classic",
+    "background_color": "#1B1630"
+   },
+   "elements": [
+    {
+     "id": "5a42e337",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a42866a",
+       "elType": "widget",
+       "settings": {
+        "title": "Ready to strike a pose?",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#fff",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a42a559",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>No downloads, no sign-ups</p>",
+        "text_color": "#E9E4FF",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a42c448",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/#booth",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "center",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "zoomIn",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

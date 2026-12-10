@@ -1,0 +1,68 @@
+{
+ "version": "0.4",
+ "title": "Footer",
+ "type": "footer",
+ "metadata": {
+  "template_type": "section-footer",
+  "include_in_zip": "1",
+  "elementor_pro_required": "1",
+  "wp_page_template": "default"
+ },
+ "content": [
+  {
+   "id": "5a580898",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "20",
+     "bottom": "56",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Footer",
+    "background_background": "classic",
+    "background_color": "#1B1630"
+   },
+   "elements": [
+    {
+     "id": "5a57e9a9",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a57caba",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.ft{text-align:center;font:400 15px \"DM Sans\";color:#CFC9E6}.ft a{color:#fff;text-decoration:none;margin:0 12px}.ft b{display:block;font:700 22px Sora;color:#fff;margin-bottom:8px}.ft p{margin:14px 0 0;font-size:13px}</style><div class=\"ft\"><b>photostrip</b>Capture the moment, right from your browser.<br><br><a href=\"/\">Home</a><a href=\"/photobooth/\">Photobooth</a><a href=\"/choose-layout/\">Layouts</a><a href=\"/weekly-spotlight/\">Spotlight</a><a href=\"/ad-free/\">Ad-Free</a><a href=\"/about/\">About &amp; FAQ</a><a href=\"/privacy-policy/\">Privacy</a><a href=\"/contact/\">Contact</a><p>&copy; 2026 Photostrip. All rights reserved.</p></div>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

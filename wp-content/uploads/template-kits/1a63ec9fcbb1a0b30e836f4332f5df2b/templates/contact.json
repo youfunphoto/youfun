@@ -1,0 +1,492 @@
+{
+ "version": "0.4",
+ "title": "Contact",
+ "type": "page",
+ "metadata": {
+  "template_type": "single-page",
+  "include_in_zip": "1",
+  "elementor_pro_required": null,
+  "wp_page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "5a53cdeb",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "90",
+     "right": "20",
+     "bottom": "90",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Hero",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a53aefc",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a53522f",
+       "elType": "widget",
+       "settings": {
+        "title": "Say hello",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a53711e",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Questions, feedback, or collab ideas? We read every message.</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a53900d",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "left",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "fadeInLeft",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a54e452",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Contact",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a542ab8",
+     "elType": "column",
+     "settings": {
+      "_column_size": 55,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a53ecda",
+       "elType": "widget",
+       "settings": {
+        "title": "Send a message",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a540bc9",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.fm{display:grid;gap:14px;font-family:\"DM Sans\"}.fm input,.fm textarea{width:100%;padding:14px 16px;border:2px solid #E9E4FF;border-radius:12px;font:16px \"DM Sans\";background:#fff}.fm button{justify-self:start;background:#FF5FA2;color:#fff;border:0;padding:15px 36px;border-radius:999px;font:600 16px Sora;cursor:pointer}</style><form class=\"fm\" action=\"mailto:hello@yourdomain.com\" method=\"post\" enctype=\"text/plain\"><input name=\"name\" placeholder=\"Your name\" required><input type=\"email\" name=\"email\" placeholder=\"Your email\" required><input name=\"subject\" placeholder=\"Subject\"><textarea name=\"message\" rows=\"6\" placeholder=\"Your message\" required></textarea><button type=\"submit\">Send message</button></form>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a54c563",
+     "elType": "column",
+     "settings": {
+      "_column_size": 45,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a5449a7",
+       "elType": "widget",
+       "settings": {
+        "title": "Other ways to reach us",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a546896",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-envelope",
+         "library": "fa-solid"
+        },
+        "title_text": "Email",
+        "description_text": "hello@yourdomain.com",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      },
+      {
+       "id": "5a548785",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fab fa-instagram",
+         "library": "fa-solid"
+        },
+        "title_text": "Instagram",
+        "description_text": "@yourbrand",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      },
+      {
+       "id": "5a54a674",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fab fa-tiktok",
+         "library": "fa-solid"
+        },
+        "title_text": "TikTok",
+        "description_text": "@yourbrand",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a557efd",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "CTA",
+    "background_background": "classic",
+    "background_color": "#1B1630"
+   },
+   "elements": [
+    {
+     "id": "5a55600e",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a550341",
+       "elType": "widget",
+       "settings": {
+        "title": "Ready to strike a pose?",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#fff",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a552230",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>No downloads. No sign-ups.</p>",
+        "text_color": "#E9E4FF",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a55411f",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "center",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "zoomIn",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

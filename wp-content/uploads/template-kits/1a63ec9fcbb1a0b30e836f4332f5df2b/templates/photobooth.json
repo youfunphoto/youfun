@@ -1,0 +1,258 @@
+{
+ "version": "0.4",
+ "title": "Photobooth",
+ "type": "page",
+ "metadata": {
+  "template_type": "single-page",
+  "include_in_zip": "1",
+  "elementor_pro_required": null,
+  "wp_page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "5a46a228",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "70",
+     "right": "20",
+     "bottom": "70",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Booth",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a468339",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a46266c",
+       "elType": "widget",
+       "settings": {
+        "title": "Photobooth",
+        "header_size": "h1",
+        "align": "center",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 52,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a46455b",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Pick a layout, allow the camera, and pose.</p>",
+        "text_color": "#5B5670",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a46644a",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>#pb{max-width:760px;margin:0 auto;font-family:'DM Sans',sans-serif;color:#1B1630}#pb .st{position:relative;background:#1B1630;border-radius:16px;overflow:hidden;aspect-ratio:4/3}#pb video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}#pb .ct{position:absolute;inset:0;display:grid;place-items:center;font:700 120px Sora,sans-serif;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.5)}#pb .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0}#pb select,#pb button{font:600 16px 'DM Sans';padding:12px 20px;border-radius:999px;border:2px solid #1B1630;background:#fff;cursor:pointer}#pb .go{background:#FF5FA2;border-color:#FF5FA2;color:#fff}#pb .sw{width:34px;height:34px;padding:0;border-radius:50%}#pb canvas{max-width:100%;max-height:640px;display:block;margin:16px auto;border-radius:6px;box-shadow:0 14px 36px rgba(27,22,48,.2)}#pb .nt{font-size:14px;color:#5B5670}#pb [hidden]{display:none!important}#pb select,#pb button{transition:transform .2s,box-shadow .2s,background .2s}#pb button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(27,22,48,.18)}#pb .sw:hover{transform:scale(1.2)}#pb .go{animation:bp 2s ease-in-out infinite}@keyframes bp{0%,100%{box-shadow:0 0 0 0 rgba(255,95,162,.5)}50%{box-shadow:0 0 0 12px rgba(255,95,162,0)}}#pb .st{transition:box-shadow .3s}#pb .st.rec{box-shadow:0 0 0 4px #FF5FA2,0 0 36px rgba(255,95,162,.55)}#pb .pp{display:block;animation:pp 1s ease-out}@keyframes pp{0%{transform:scale(2.2);opacity:0}25%{transform:scale(1);opacity:1}100%{transform:scale(.8);opacity:.2}}#pb .fl{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}#pb .fl.fire{animation:ff .45s ease-out}@keyframes ff{0%{opacity:.95}100%{opacity:0}}#pb .dots{display:flex;gap:8px;justify-content:center;margin-top:14px}#pb .dots i{width:12px;height:12px;border-radius:50%;background:#E9E4FF;transition:background .3s,transform .3s}#pb .dots i.on{background:#FF5FA2;transform:scale(1.3)}#pb canvas.drop{animation:cd .8s cubic-bezier(.2,.9,.3,1.2)}@keyframes cd{from{opacity:0;transform:translateY(-60px) rotate(-4deg) scale(.9)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div id=\"pb\"><div class=\"st\"><video id=\"pbv\" autoplay playsinline muted></video><div class=\"ct\" id=\"pbc\"></div><div class=\"fl\" id=\"pbf\"></div></div><div class=\"dots\" id=\"pbp\"></div>\n<div class=\"row\"><select id=\"pbl\"><option value=\"s4\">Original strip (4 shots)</option><option value=\"s3\">Short strip (3 shots)</option><option value=\"g4\">Grid (2 x 2)</option></select>\n<span id=\"pbw\"></span><button class=\"go\" id=\"pbg\">Take photos</button><button id=\"pbd\" hidden>Download</button></div>\n<p class=\"nt\" id=\"pbm\">Your photos stay in your browser. Nothing is uploaded or stored.</p><canvas id=\"pbo\" hidden></canvas></div>\n<script>(function(){var $=function(i){return document.getElementById(i)},st=document.querySelector(\"#pb .st\"),fl=$(\"pbf\"),dt=$(\"pbp\"),v=$(\"pbv\"),c=$(\"pbc\"),o=$(\"pbo\"),g=$(\"pbg\"),d=$(\"pbd\"),m=$(\"pbm\"),sel=$(\"pbl\"),col=\"#FF5FA2\",tc=\"#fff\",sh=[],busy=false,ok=false;\nvar LY={s4:{n:4,c:1},s3:{n:3,c:1},g4:{n:4,c:2}},CL=[[\"#FF5FA2\",\"#fff\"],[\"#CFE8FF\",\"#1B1630\"],[\"#FFE680\",\"#1B1630\"],[\"#1B1630\",\"#fff\"],[\"#fff\",\"#1B1630\"],[\"#C9B6FF\",\"#1B1630\"]];\nCL.forEach(function(k){var b=document.createElement(\"button\");b.className=\"sw\";b.style.background=k[0];b.title=k[0];b.onclick=function(){col=k[0];tc=k[1];if(sh.length)draw()};$(\"pbw\").appendChild(b)});\nfunction flash(){fl.classList.remove(\"fire\");void fl.offsetWidth;fl.classList.add(\"fire\")}function dots(k){var n=LY[sel.value].n,s=\"\";for(var j=0;j<n;j++)s+=\"<i\"+(j<k?\" class=on\":\"\")+\"></i>\";dt.innerHTML=s}function wait(t){return new Promise(function(r){setTimeout(r,t)})}\nfunction snap(){var t=document.createElement(\"canvas\");t.width=400;t.height=300;var x=t.getContext(\"2d\"),w=v.videoWidth,h=v.videoHeight,r=Math.min(w/400,h/300),a=400*r,b=300*r;x.translate(400,0);x.scale(-1,1);x.drawImage(v,(w-a)/2,(h-b)/2,a,b,0,0,400,300);return t}\nfunction draw(a){var L=LY[sel.value],p=30,e=20,rows=Math.ceil(L.n/L.c);o.width=p*2+L.c*400+(L.c-1)*e;o.height=p*2+rows*300+(rows-1)*e+90;var x=o.getContext(\"2d\");x.fillStyle=col;x.fillRect(0,0,o.width,o.height);sh.forEach(function(s,i){x.drawImage(s,p+(i%L.c)*(400+e),p+Math.floor(i/L.c)*(300+e))});x.fillStyle=tc;x.font=\"700 28px sans-serif\";x.textAlign=\"center\";x.fillText(\"photobooth - \"+new Date().toLocaleDateString(),o.width/2,o.height-34);o.hidden=false;d.hidden=false;if(a){o.classList.remove(\"drop\");void o.offsetWidth;o.classList.add(\"drop\")}}\nasync function cam(){if(ok)return true;try{v.srcObject=await navigator.mediaDevices.getUserMedia({video:{facingMode:\"user\"},audio:false});try{await v.play()}catch(x){}ok=true;m.textContent=\"Camera is ready. Pick a layout, then press Take photos.\";return true}catch(e){m.textContent=\"Camera is blocked or needs HTTPS. Allow camera access in your browser, then press Take photos.\";return false}}g.onclick=async function(){if(busy)return;busy=true;if(!(await cam())){busy=false;return}await wait(400);\nsh=[];o.hidden=true;d.hidden=true;dots(0);for(var i=0;i<LY[sel.value].n;i++){m.textContent=\"Pose \"+(i+1)+\" of \"+LY[sel.value].n;st.classList.add(\"rec\");for(var k=3;k>0;k--){c.innerHTML=\"<b class=pp>\"+k+\"</b>\";await wait(1000)}c.innerHTML=\"\";st.classList.remove(\"rec\");flash();sh.push(snap());dots(i+1)}draw(1);g.textContent=\"Retake\";m.textContent=\"Pick a frame color, then download.\";busy=false};\nd.onclick=function(){o.toBlob(function(b){var a=document.createElement(\"a\");a.href=URL.createObjectURL(b);a.download=\"photostrip.png\";a.click()})};if(\"IntersectionObserver\"in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();cam()}},{threshold:.25});io.observe(st)}else{cam()}})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a477ab1",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Tips",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a46e006",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a46c117",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-video",
+         "library": "fa-solid"
+        },
+        "title_text": "Allow camera",
+        "description_text": "Tap Allow when your browser asks.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a471de4",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a46fef5",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-sun",
+         "library": "fa-solid"
+        },
+        "title_text": "Find good light",
+        "description_text": "Face a window for a clean strip.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a475bc2",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a473cd3",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-shield-alt",
+         "library": "fa-solid"
+        },
+        "title_text": "Stays on your device",
+        "description_text": "Nothing is uploaded or stored.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 320,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

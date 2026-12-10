@@ -1,0 +1,414 @@
+{
+ "version": "0.4",
+ "title": "Privacy Policy",
+ "type": "page",
+ "metadata": {
+  "template_type": "single-page",
+  "include_in_zip": "1",
+  "elementor_pro_required": null,
+  "wp_page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "5a5619a8",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "90",
+     "right": "20",
+     "bottom": "90",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Hero",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a55fab9",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a559dec",
+       "elType": "widget",
+       "settings": {
+        "title": "Privacy Policy",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a55bcdb",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Last updated: December 2026</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a55dbca",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/#booth",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "left",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "fadeInLeft",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a574efe",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Policy",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a57300f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a563897",
+       "elType": "widget",
+       "settings": {
+        "title": "Your photos",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a565786",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Photos are captured and processed locally in your browser, and we do not upload or store them</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a567675",
+       "elType": "widget",
+       "settings": {
+        "title": "Camera access",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a569564",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>We ask for camera permission only to take your photo strip, and you can revoke it any time in your browser settings</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a56b453",
+       "elType": "widget",
+       "settings": {
+        "title": "Analytics and ads",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a56d342",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>We may use cookies for analytics and advertising, so replace this section with your own provider details</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a56f231",
+       "elType": "widget",
+       "settings": {
+        "title": "Contact",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a571120",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Questions about privacy? Email hello@yourdomain.com</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

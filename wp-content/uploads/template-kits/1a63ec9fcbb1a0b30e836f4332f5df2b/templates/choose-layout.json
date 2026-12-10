@@ -1,0 +1,621 @@
+{
+ "version": "0.4",
+ "title": "Choose Layout",
+ "type": "page",
+ "metadata": {
+  "template_type": "single-page",
+  "include_in_zip": "1",
+  "elementor_pro_required": null,
+  "wp_page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "5a439cd1",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "90",
+     "right": "20",
+     "bottom": "90",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Hero",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a437de2",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a432115",
+       "elType": "widget",
+       "settings": {
+        "title": "Choose your layout",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a434004",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Strips, grids, and seasonal collabs. Pick the one that matches your vibe.</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a435ef3",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "left",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "fadeInLeft",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a44188d",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Layout grid",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a43f99e",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a43bbc0",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;font-family:\"DM Sans\",sans-serif}.cg .cd{text-align:center}.cg .s{display:grid;gap:6px;padding:10px 10px 28px;border-radius:6px;box-shadow:0 10px 28px rgba(27,22,48,.14);max-width:150px;margin:0 auto 14px}.cg .s i{display:block;aspect-ratio:4/3;border-radius:3px}.cg h4{font:700 18px Sora,sans-serif;color:#1B1630;margin:0 0 4px}.cg p{font-size:14px;color:#5B5670;margin:0}@media(max-width:900px){.cg{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.cg{grid-template-columns:1fr}}.rv>div,.rv .cd{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.2)}.rv.in>div,.rv.in .cd{opacity:1;transform:none}.rv.in>:nth-child(2){transition-delay:.12s}.rv.in>:nth-child(3){transition-delay:.24s}.rv.in>:nth-child(4){transition-delay:.36s}.rv.in>:nth-child(n+5){transition-delay:.48s}.cg .cd .s{transition:transform .35s cubic-bezier(.2,.9,.3,1.4),box-shadow .35s}.cg .cd:hover .s{transform:translateY(-10px) rotate(-3deg);box-shadow:0 22px 44px rgba(255,95,162,.3)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div class=\"cg rv\"><div class=\"cd\"><div class=\"s\" style=\"background:#fff;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i></div><h4>Original Strip</h4><p>The classic 4-shot booth strip.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#FFD1E6;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Short Strip</h4><p>Three poses, quick and cute.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#CFE8FF;grid-template-columns:repeat(2,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Grid of 4</h4><p>A 2 x 2 square for feeds.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#FFE0EF;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Hearts Filter</h4><p>Pink frame with a heart vibe.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#FFF0A6;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#E9DDFF\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#E9DDFF\"></i><i style=\"background:#E9DDFF\"></i></div><h4>Vintage</h4><p>Warm tones, old-school feel.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#FF5FA2;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>With Love</h4><p>Made for couples and besties.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#1B1630;grid-template-columns:repeat(1,1fr)\"><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i><i style=\"background:#CFE8FF\"></i></div><h4>Midnight</h4><p>Dark frame, bright faces.</p></div><div class=\"cd\"><div class=\"s\" style=\"background:#C9F2DC;grid-template-columns:repeat(2,1fr)\"><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i><i style=\"background:#fff\"></i></div><h4>Mint Grid</h4><p>Fresh and playful 2 x 2.</p></div></div><script>(function(){var q=document.querySelectorAll(\".rv:not(.ob)\");function cnt(e){e.querySelectorAll(\"[data-n]\").forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||\"\",t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1200);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}function go(e){e.classList.add(\"in\",\"ob\");cnt(e)}if(!(\"IntersectionObserver\"in window)){q.forEach(go);return}var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{threshold:.15});q.forEach(function(e){io.observe(e)})})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      },
+      {
+       "id": "5a43daaf",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "center",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "zoomIn",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a449449",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Not sure which to pick?",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a44755a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a44377c",
+       "elType": "widget",
+       "settings": {
+        "title": "Not sure which to pick?",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 42,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a44566b",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>A quick guide.</p>",
+        "text_color": "#5B5670",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a456cd2",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "20",
+     "bottom": "0",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Guide",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a44d227",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a44b338",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-user",
+         "library": "fa-solid"
+        },
+        "title_text": "Solo",
+        "description_text": "Original Strip shows off your best four poses.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a451005",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a44f116",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-user-friends",
+         "library": "fa-solid"
+        },
+        "title_text": "Duo",
+        "description_text": "Hearts Filter and With Love fit two faces.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a454de3",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a452ef4",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-users",
+         "library": "fa-solid"
+        },
+        "title_text": "Group",
+        "description_text": "Grid of 4 keeps everyone in frame.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 320,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a46077d",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "CTA",
+    "background_background": "classic",
+    "background_color": "#1B1630"
+   },
+   "elements": [
+    {
+     "id": "5a45e88e",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a458bc1",
+       "elType": "widget",
+       "settings": {
+        "title": "Ready to strike a pose?",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#fff",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a45aab0",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>No downloads. No sign-ups.</p>",
+        "text_color": "#E9E4FF",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a45c99f",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "center",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "zoomIn",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

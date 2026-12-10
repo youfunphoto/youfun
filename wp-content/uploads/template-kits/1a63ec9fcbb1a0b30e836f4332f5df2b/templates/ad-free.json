@@ -1,0 +1,591 @@
+{
+ "version": "0.4",
+ "title": "Ad-Free",
+ "type": "page",
+ "metadata": {
+  "template_type": "single-page",
+  "include_in_zip": "1",
+  "elementor_pro_required": null,
+  "wp_page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "5a4bf33c",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "90",
+     "right": "20",
+     "bottom": "90",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Hero",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a4bd44d",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4b7780",
+       "elType": "widget",
+       "settings": {
+        "title": "Go ad-free",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a4b966f",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Support the project and enjoy a calm, ad-free booth.</p>",
+        "text_color": "#5B5670",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInLeft",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a4bb55e",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "left",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "fadeInLeft",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a4c5009",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Plans",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a4c311a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4c122b",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.pr{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;max-width:860px;margin:0 auto;font-family:\"DM Sans\",sans-serif}.pr div{border-radius:20px;padding:36px;background:#fff;border:2px solid #E9E4FF}.pr .hl{background:#1B1630;color:#fff;border-color:#1B1630}.pr h3{font:700 24px Sora;margin:0}.pr .p{font:700 44px Sora;margin:12px 0;color:#FF5FA2}.pr ul{padding-left:18px;line-height:2}@media(max-width:700px){.pr{grid-template-columns:1fr}}.rv>div,.rv .cd{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.2)}.rv.in>div,.rv.in .cd{opacity:1;transform:none}.rv.in>:nth-child(2){transition-delay:.12s}.rv.in>:nth-child(3){transition-delay:.24s}.rv.in>:nth-child(4){transition-delay:.36s}.rv.in>:nth-child(n+5){transition-delay:.48s}.rv.in.qq>div:hover,.rv.in.pr>div:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(27,22,48,.16)}.pr .hl{animation:gl 3s ease-in-out infinite}@keyframes gl{0%,100%{box-shadow:0 0 0 0 rgba(255,95,162,.45)}50%{box-shadow:0 0 0 14px rgba(255,95,162,0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div class=\"pr rv\"><div class=\"\"><h3>Free</h3><div class=\"p\">$0</div><ul><li>All layouts</li><li>Frame colors</li><li>Instant download</li><li>Supported by ads</li></ul></div><div class=\"hl\"><h3>Ad-Free</h3><div class=\"p\">$2 / month</div><ul><li>Everything in Free</li><li>No ads</li><li>Early access to layouts</li><li>Support the team</li></ul></div></div><script>(function(){var q=document.querySelectorAll(\".rv:not(.ob)\");function cnt(e){e.querySelectorAll(\"[data-n]\").forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||\"\",t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1200);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}function go(e){e.classList.add(\"in\",\"ob\");cnt(e)}if(!(\"IntersectionObserver\"in window)){q.forEach(go);return}var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{threshold:.15});q.forEach(function(e){io.observe(e)})})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a4d2892",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Benefits",
+    "background_background": "classic",
+    "background_color": "#F6F2FF"
+   },
+   "elements": [
+    {
+     "id": "5a4c8de7",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4c6ef8",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-heart",
+         "library": "fa-solid"
+        },
+        "title_text": "Keeps us going",
+        "description_text": "Your support funds new layouts.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a4ccbc5",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4cacd6",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-ban",
+         "library": "fa-solid"
+        },
+        "title_text": "No ads",
+        "description_text": "A cleaner screen while you pose.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 160,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "5a4d09a3",
+     "elType": "column",
+     "settings": {
+      "_column_size": 33,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4ceab4",
+       "elType": "widget",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-gift",
+         "library": "fa-solid"
+        },
+        "title_text": "Early access",
+        "description_text": "Try seasonal layouts first.",
+        "position": "top",
+        "primary_color": "#FF5FA2",
+        "title_color": "#1B1630",
+        "description_color": "#5B5670",
+        "title_size": "h3",
+        "_animation": "fadeInUp",
+        "_animation_delay": 320,
+        "animation_duration": "slow",
+        "hover_animation": "float"
+       },
+       "elements": [],
+       "widgetType": "icon-box"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a4e011b",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "FAQ",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "5a4de22c",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4d4781",
+       "elType": "widget",
+       "settings": {
+        "title": "Questions",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#1B1630",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 42,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a4dc33d",
+       "elType": "widget",
+       "settings": {
+        "tabs": [
+         {
+          "tab_title": "Is it really free?",
+          "tab_content": "<p>Yes. The photobooth is free to use. An ad-free plan is optional.</p>",
+          "_id": "5a4d6670"
+         },
+         {
+          "tab_title": "Which browsers work?",
+          "tab_content": "<p>Any modern browser with camera support: Chrome, Safari, Edge, and Firefox.</p>",
+          "_id": "5a4d855f"
+         },
+         {
+          "tab_title": "How do I use this site?",
+          "tab_content": "<p>Choose a layout, allow camera access, then pose for each shot after a 3-second countdown. Pick a frame color and press Download.</p>",
+          "_id": "5a4da44e"
+         }
+        ],
+        "title_color": "#1B1630",
+        "tab_active_color": "#FF5FA2",
+        "content_color": "#5B5670",
+        "_animation": "fadeInRight",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "accordion"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5a4e9bc6",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "CTA",
+    "background_background": "classic",
+    "background_color": "#1B1630"
+   },
+   "elements": [
+    {
+     "id": "5a4e7cd7",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a4e200a",
+       "elType": "widget",
+       "settings": {
+        "title": "Ready to strike a pose?",
+        "header_size": "h2",
+        "align": "center",
+        "title_color": "#fff",
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "700",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 26,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 0,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "5a4e3ef9",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>No downloads. No sign-ups.</p>",
+        "text_color": "#E9E4FF",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "DM Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "_animation": "fadeInUp",
+        "_animation_delay": 120,
+        "animation_duration": "slow"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5a4e5de8",
+       "elType": "widget",
+       "settings": {
+        "text": "Start photobooth",
+        "link": {
+         "url": "/photobooth/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "align": "center",
+        "background_color": "#FF5FA2",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": false
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "36",
+         "bottom": "16",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Sora",
+        "typography_font_weight": "600",
+        "_animation": "zoomIn",
+        "_animation_delay": 260,
+        "animation_duration": "slow",
+        "hover_animation": "grow"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

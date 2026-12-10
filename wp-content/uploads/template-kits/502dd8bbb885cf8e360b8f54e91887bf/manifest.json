@@ -1,0 +1,1725 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Zoorilla",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots\/homepage.jpg",
+            "source": "templates\/homepage.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/homepage\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Attraction",
+            "screenshot": "screenshots\/attraction.jpg",
+            "source": "templates\/attraction.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/attraction\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Attraction Detail",
+            "screenshot": "screenshots\/attraction-detail.jpg",
+            "source": "templates\/attraction-detail.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/attraction-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Tickets",
+            "screenshot": "screenshots\/tickets.jpg",
+            "source": "templates\/tickets.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/tickets\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Conservation",
+            "screenshot": "screenshots\/conservation.jpg",
+            "source": "templates\/conservation.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/conservation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.jpg",
+            "source": "templates\/gallery.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Donation",
+            "screenshot": "screenshots\/donation.jpg",
+            "source": "templates\/donation.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/donation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Theme Builder - Header (Elementor Pro)",
+            "screenshot": "screenshots\/theme-builder-header-elementor-pro-.jpg",
+            "source": "templates\/theme-builder-header-elementor-pro-.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/?elementor_library=theme-builder-header-elementor-pro",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Theme Builder - Footer (Elementor Pro)",
+            "screenshot": "screenshots\/theme-builder-footer-elementor-pro-.jpg",
+            "source": "templates\/theme-builder-footer-elementor-pro-.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/zookit\/?elementor_library=theme-builder-footer-elementor-pro",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.5.6",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.6.3",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "image-home-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/image-home-1-800x500.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 198970,
+            "dimensions": [
+                1920,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/bengal-tiger-lying-down-8DL39WC"
+        },
+        {
+            "filename": "ticket.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/ticket.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 956,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "visit-2.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/visit-2.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1439,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "elephant.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/elephant.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1510,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "image-home-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/image-home-2-800x667.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 248797,
+            "dimensions": [
+                1920,
+                1600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/pink-flamingo-the-greater-flamingo-is-the-most-com-8GD65EF"
+        },
+        {
+            "filename": "explore-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/explore-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 152147,
+            "dimensions": [
+                800,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/a-group-of-giraffes-in-an-outdoor-zoo-6PA9L35"
+        },
+        {
+            "filename": "explore-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/explore-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 155994,
+            "dimensions": [
+                800,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/panda-LHEW8PJ"
+        },
+        {
+            "filename": "explore-3a.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/explore-3a.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 91771,
+            "dimensions": [
+                800,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/hands-holding-wild-birds-in-a-zoo-AAV93CE"
+        },
+        {
+            "filename": "explore-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/explore-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                },
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                }
+            ],
+            "filesize": 109701,
+            "dimensions": [
+                800,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-in-the-reserve-is-playing-with-a-kangaroo-NMVEF2B"
+        },
+        {
+            "filename": "image-home-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/image-home-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 75649,
+            "dimensions": [
+                800,
+                850
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-feed-squirrel-monkey-in-zoo-park-EEYC5DS"
+        },
+        {
+            "filename": "image-home-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/image-home-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                }
+            ],
+            "filesize": 46354,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/curious-red-panda-YAWNWES"
+        },
+        {
+            "filename": "packages-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/packages-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                }
+            ],
+            "filesize": 103161,
+            "dimensions": [
+                800,
+                600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-family-watches-giraffes-in-a-mauritius-park-L93S6G4"
+        },
+        {
+            "filename": "packages-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/packages-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                }
+            ],
+            "filesize": 54764,
+            "dimensions": [
+                800,
+                600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/close-up-of-giraffes-in-africa-PDPMPCV"
+        },
+        {
+            "filename": "packages-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/packages-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 97300,
+            "dimensions": [
+                800,
+                600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/tourists-watching-the-insect-in-terrarium-at-zoo-L3VPWTM"
+        },
+        {
+            "filename": "bg-cta.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-cta-800x400.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                },
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 77120,
+            "dimensions": [
+                1600,
+                800
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "testimonial-image-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/testimonial-image-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 43959,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-glad-young-afro-american-woman-laughs--XPZF67S"
+        },
+        {
+            "filename": "event-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/event-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 40676,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/teacher-with-small-children-sitting-outdoors-learn-S84HTDP"
+        },
+        {
+            "filename": "event-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/event-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 41627,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/herd-of-ankole-watusi-cattle-in-zoo-XYRLL4N"
+        },
+        {
+            "filename": "instagram-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/instagram-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                }
+            ],
+            "filesize": 197758,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/candids-in-public-of-people-visiting-the-local-zoo-U96N53Y"
+        },
+        {
+            "filename": "instagram-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/instagram-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 99598,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/jaguar-resting-on-the-rock-in-zoo-NSAGTH3"
+        },
+        {
+            "filename": "instagram-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/instagram-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 196575,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/green-iguana-standing-on-a-branch-FG8CNAU"
+        },
+        {
+            "filename": "explore-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/explore-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 150421,
+            "dimensions": [
+                800,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/when-david-meets-not-one-but-two-goliaths-a-tiny-b-SLC9NNL"
+        },
+        {
+            "filename": "instagram-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/instagram-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                }
+            ],
+            "filesize": 82525,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-hug-fax-in-the-park-78ALSMF"
+        },
+        {
+            "filename": "bg-attraction-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-attraction-1-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                }
+            ],
+            "filesize": 152779,
+            "dimensions": [
+                1920,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/midsection-of-woman-holding-out-palm-towards-deer--S2J2SHL"
+        },
+        {
+            "filename": "attraction-6.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-6-800x711.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                }
+            ],
+            "filesize": 115616,
+            "dimensions": [
+                900,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/dolphin-show-in-aquarium-NC4EUTS"
+        },
+        {
+            "filename": "attraction-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-4-800x711.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                }
+            ],
+            "filesize": 73315,
+            "dimensions": [
+                900,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/white-owl-ENRBJUY"
+        },
+        {
+            "filename": "attraction-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-3-800x711.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 97752,
+            "dimensions": [
+                900,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/tiger-PGYN3EP"
+        },
+        {
+            "filename": "attraction-7.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-7-800x430.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                }
+            ],
+            "filesize": 179645,
+            "dimensions": [
+                1600,
+                860
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/green-chameleon-sits-on-a-branch-close-wild-animal-A63WDYN"
+        },
+        {
+            "filename": "attraction-5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-5-800x711.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                }
+            ],
+            "filesize": 96890,
+            "dimensions": [
+                900,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/wild-monkey-family-PYTPHRN"
+        },
+        {
+            "filename": "attraction-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-1-800x711.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                }
+            ],
+            "filesize": 128897,
+            "dimensions": [
+                900,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/african-savannah-elephant-eating-at-a-zoo-3JAJNVW"
+        },
+        {
+            "filename": "attraction-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/attraction-2-800x711.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction.json",
+                    "name": "Attraction"
+                },
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                },
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                }
+            ],
+            "filesize": 76212,
+            "dimensions": [
+                900,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/close-up-portrait-of-beautiful-eurasian-lynx-in-th-V3K52SU"
+        },
+        {
+            "filename": "gallery-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-3-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 101916,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/close-up-of-green-iguana-on-its-habitat-on-land-wo-KEJJTTJ"
+        },
+        {
+            "filename": "gallery-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-4-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 122074,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/turtle-AD349CM"
+        },
+        {
+            "filename": "gallery-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 110487,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/a-pig-nosed-turtle-enjoying-a-swim-about-at-london-8X4SZY9"
+        },
+        {
+            "filename": "gallery-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-2-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                }
+            ],
+            "filesize": 56789,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/close-up-of-funny-green-chameleon-moves-along-tree-8FV8WS6"
+        },
+        {
+            "filename": "gallery-5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/attraction-detail.json",
+                    "name": "Attraction Detail"
+                }
+            ],
+            "filesize": 126045,
+            "dimensions": [
+                800,
+                450
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/beautiful-green-7WQGN2B"
+        },
+        {
+            "filename": "bg-ticket-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-ticket-1-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/tickets.json",
+                    "name": "Tickets"
+                }
+            ],
+            "filesize": 226372,
+            "dimensions": [
+                1750,
+                934
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/people-with-deer-on-grassy-field-WZGPNNL"
+        },
+        {
+            "filename": "bg-conservation-v2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-conservation-v2-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                }
+            ],
+            "filesize": 195592,
+            "dimensions": [
+                1920,
+                1025
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/nature-VL8YV6J"
+        },
+        {
+            "filename": "bg-about-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-about-2-800x430.jpg",
+            "templates": [
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 200424,
+            "dimensions": [
+                1600,
+                860
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/animals-FMZMKL4"
+        },
+        {
+            "filename": "gallery-tiger-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-tiger-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 91751,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/tiger-wildlife-mammal-predator-wild-carnivore-anim-4SUZH9T"
+        },
+        {
+            "filename": "gallery-reptile-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-reptile-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 73907,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/beautiful-green-7WQGN2B"
+        },
+        {
+            "filename": "gallery-bird-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-bird-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 84349,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/blue-and-gold-macaw-PHRHTTP"
+        },
+        {
+            "filename": "instagram-5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/instagram-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/conservation.json",
+                    "name": "Conservation"
+                }
+            ],
+            "filesize": 103636,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/red-panda-WLCSHCX"
+        },
+        {
+            "filename": "bg-about-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-about-1-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 212412,
+            "dimensions": [
+                1920,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/pink-flamingo-the-greater-flamingo-is-the-most-com-ND7CF6X"
+        },
+        {
+            "filename": "testimonial-5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/testimonial-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 19824,
+            "dimensions": [
+                150,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/face-of-young-persian-businessman-in-suit-LLNH96K"
+        },
+        {
+            "filename": "logo-1a.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/logo-1a.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1115,
+            "dimensions": [
+                171,
+                46
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-3.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1216,
+            "dimensions": [
+                171,
+                45
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-12.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-12.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1313,
+            "dimensions": [
+                171,
+                42
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-13.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-13.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1145,
+            "dimensions": [
+                171,
+                41
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-2.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1056,
+            "dimensions": [
+                171,
+                32
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-6.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-6.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1347,
+            "dimensions": [
+                170,
+                54
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-7.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-7.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1200,
+            "dimensions": [
+                170,
+                53
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-11.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/Logo-11.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 1783,
+            "dimensions": [
+                170,
+                49
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "bg-gallery-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-gallery-1-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 236461,
+            "dimensions": [
+                1600,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/joyful-ethnic-mother-and-kids-stroking-cute-donkey-4UGBBSQ"
+        },
+        {
+            "filename": "gallery-tiger-5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-tiger-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 89764,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/bengal-tiger-sleeping-on-another-one-P2JVBQJ"
+        },
+        {
+            "filename": "gallery-tiger-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-tiger-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 131746,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/tiger-LAEWU9F"
+        },
+        {
+            "filename": "gallery-tiger-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-tiger-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 99137,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/animal-K86942A"
+        },
+        {
+            "filename": "gallery-tiger-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-tiger-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 86118,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/white-bengal-tiger-P2GWMX6"
+        },
+        {
+            "filename": "gallery-reptile-2.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-reptile-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 90050,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/green-chameleon-sits-on-a-branch-close-wild-animal-A63WDYN"
+        },
+        {
+            "filename": "gallery-bird-6.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-bird-6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 44076,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/sun-conure-PZHPMHQ"
+        },
+        {
+            "filename": "gallery-bird-1.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-bird-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 51515,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/hands-holding-wild-birds-in-a-zoo-AAV93CE"
+        },
+        {
+            "filename": "gallery-bird-3.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-bird-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 54326,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/mom-and-son-feeding-bird-in-the-zoo-TTCY5VR"
+        },
+        {
+            "filename": "gallery-bird-5.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-bird-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 76808,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/scarlet-macaws-copan-honduras-JN88YRR"
+        },
+        {
+            "filename": "gallery-bird-4.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/gallery-bird-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 62016,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/scarlet-macaw-flying-copan-honduras-64UGZM4"
+        },
+        {
+            "filename": "bg-faq.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-faq-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 233618,
+            "dimensions": [
+                1920,
+                1025
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/african-savannah-elephant-in-a-zoo-APM2VNE"
+        },
+        {
+            "filename": "bg-donation.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-donation-800x427.jpg",
+            "templates": [
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 80729,
+            "dimensions": [
+                1920,
+                1025
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/deers-and-animals-in-nara-park-kyoto-japan-9JJP5DG"
+        },
+        {
+            "filename": "wolf-icon.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/wolf-icon.png",
+            "templates": [
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 2158,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "owl-icon.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/owl-icon.png",
+            "templates": [
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 2058,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "monkey-icon.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/monkey-icon.png",
+            "templates": [
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 2500,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "hippo-icon.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/hippo-icon.png",
+            "templates": [
+                {
+                    "source": "templates\/donation.json",
+                    "name": "Donation"
+                }
+            ],
+            "filesize": 2563,
+            "dimensions": [
+                120,
+                120
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/awr-zoo-filled-color-7GBK2NE"
+        },
+        {
+            "filename": "bg-contact.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-contact-800x500.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 228138,
+            "dimensions": [
+                1500,
+                938
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/koala-bear-in-the-zoo-PX5YGQL"
+        },
+        {
+            "filename": "bg-footer.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/zookit\/wp-content\/uploads\/sites\/87\/2022\/03\/bg-footer-800x169.png",
+            "templates": [
+                {
+                    "source": "templates\/theme-builder-footer-elementor-pro-.json",
+                    "name": "Theme Builder - Footer (Elementor Pro)"
+                }
+            ],
+            "filesize": 10210,
+            "dimensions": [
+                1920,
+                405
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/forest-illustration-background-CKVDVXL"
+        }
+    ]
+}

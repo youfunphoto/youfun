@@ -1,0 +1,85 @@
+{
+ "version": "0.4",
+ "title": "Header",
+ "type": "header",
+ "metadata": {
+  "template_type": "section-header",
+  "include_in_zip": "1",
+  "elementor_pro_required": "1",
+  "wp_page_template": "default"
+ },
+ "content": [
+  {
+   "id": "5a57abcb",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "18",
+     "right": "20",
+     "bottom": "18",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Header",
+    "background_background": "classic",
+    "background_color": "#FFFFFF",
+    "sticky": "top",
+    "sticky_on": [
+     "desktop",
+     "tablet",
+     "mobile"
+    ],
+    "sticky_effects_offset": 40,
+    "animation": "fadeInDown",
+    "z_index": "99",
+    "box_shadow_box_shadow_type": "yes",
+    "box_shadow_box_shadow": {
+     "horizontal": 0,
+     "vertical": 6,
+     "blur": 24,
+     "spread": 0,
+     "color": "rgba(27,22,48,0.08)"
+    }
+   },
+   "elements": [
+    {
+     "id": "5a578cdc",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a576ded",
+       "elType": "widget",
+       "settings": {
+        "html": "<link href=\"https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap\" rel=\"stylesheet\"><style>.hd{display:flex;align-items:center;justify-content:space-between;font-family:Sora,sans-serif}.hd a{text-decoration:none;color:#1B1630}.hd .lg{font-weight:700;font-size:22px}.hd .lg span{color:#FF5FA2}.hd nav{display:flex;gap:22px;align-items:center;font:500 15px \"DM Sans\"}.hd nav a:hover{color:#FF5FA2}.hd .bt{background:#1B1630;color:#fff!important;padding:10px 22px;border-radius:999px}@media(max-width:900px){.hd nav a:not(.bt){display:none}}.hd nav a:not(.bt){position:relative}.hd nav a:not(.bt)::after{content:\"\";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#FF5FA2;transition:width .3s}.hd nav a:not(.bt):hover::after{width:100%}.hd .bt{transition:transform .25s,background .25s}.hd .bt:hover{transform:translateY(-2px);background:#FF5FA2}.hd .lg span{display:inline-block;animation:wob 3s ease-in-out infinite}@keyframes wob{0%,100%{transform:rotate(0)}50%{transform:rotate(-6deg) translateY(-2px)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv>*,.rv .cd{opacity:1!important;transform:none!important}}</style><div class=\"hd\"><a class=\"lg\" href=\"/\">photo<span>strip</span></a><nav><a href=\"/\">Home</a><a href=\"/choose-layout/\">Layouts</a><a href=\"/weekly-spotlight/\">Spotlight</a><a href=\"/ad-free/\">Ad-Free</a><a href=\"/about/\">About</a><a href=\"/contact/\">Contact</a><a class=\"bt\" href=\"/photobooth/\">Start photobooth</a></nav></div><script>(function(){var l=document.querySelector('link[rel=\"https://api.w.org/\"]');if(!l)return;var p;try{p=new URL(l.href).pathname.replace(/wp-json\\/?$/,\"\").replace(/\\/$/,\"\")}catch(e){return}if(!p)return;function fx(){document.querySelectorAll('a[href^=\"/\"]').forEach(function(a){var h=a.getAttribute(\"href\");if(h.indexOf(\"//\")===0||h===p||h.indexOf(p+\"/\")===0||a.getAttribute(\"data-fx\"))return;a.setAttribute(\"data-fx\",\"1\");a.setAttribute(\"href\",p+h)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",fx);else fx()})();</script>"
+       },
+       "elements": [],
+       "widgetType": "html"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": []
+}

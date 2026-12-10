@@ -1,0 +1,180 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "youfunphoto",
+    "page_builder": "elementor",
+    "kit_version": "1.7.0",
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.5.6",
+            "file": "elementor/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.6.3",
+            "file": "elementor-pro/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [],
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots/global-kit-styles.jpg",
+            "source": "templates/global.json",
+            "preview_url": "",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area"
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots/homepage.jpg",
+            "source": "templates/homepage.json",
+            "preview_url": "",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Choose Layout",
+            "screenshot": "screenshots/choose-layout.jpg",
+            "source": "templates/choose-layout.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Photobooth",
+            "screenshot": "screenshots/photobooth.jpg",
+            "source": "templates/photobooth.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Weekly Spotlight",
+            "screenshot": "screenshots/weekly-spotlight.jpg",
+            "source": "templates/weekly-spotlight.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Ad-Free",
+            "screenshot": "screenshots/ad-free.jpg",
+            "source": "templates/ad-free.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots/about.jpg",
+            "source": "templates/about.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots/contact.jpg",
+            "source": "templates/contact.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Privacy Policy",
+            "screenshot": "screenshots/privacy-policy.jpg",
+            "source": "templates/privacy-policy.json",
+            "preview_url": "",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Theme Builder - Header (Elementor Pro)",
+            "screenshot": "screenshots/theme-builder-header-elementor-pro-.jpg",
+            "source": "templates/theme-builder-header-elementor-pro-.json",
+            "preview_url": "",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Theme Builder - Footer (Elementor Pro)",
+            "screenshot": "screenshots/theme-builder-footer-elementor-pro-.jpg",
+            "source": "templates/theme-builder-footer-elementor-pro-.json",
+            "preview_url": "",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        }
+    ]
+}
